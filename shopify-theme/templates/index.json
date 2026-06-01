@@ -1,0 +1,373 @@
+{
+  "sections": {
+    "nocta_hero": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sound That Moves You",
+            "heading_size": "h0"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Discover studio-quality headphones, speakers and microphones crafted for audiophiles who refuse to compromise.",
+            "text_style": "body"
+          }
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop Collection",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "Our Story",
+            "button_link_2": "shopify://collections/all",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": ["heading", "text", "buttons"],
+      "settings": {
+        "image_overlay_opacity": 70,
+        "image_height": "large",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "left",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "nocta_tagline": {
+      "type": "rich-text",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Headphones ◆ Earbuds ◆ Speakers ◆ Microphones ◆ DAC & Accessories</p>"
+          }
+        }
+      },
+      "block_order": ["text"],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 28,
+        "padding_bottom": 12
+      }
+    },
+    "nocta_categories": {
+      "type": "collection-list",
+      "blocks": {
+        "cat_headphones": {
+          "type": "featured_collection",
+          "settings": { "collection": "headphones" }
+        },
+        "cat_earbuds": {
+          "type": "featured_collection",
+          "settings": { "collection": "earbuds" }
+        },
+        "cat_speakers": {
+          "type": "featured_collection",
+          "settings": { "collection": "speakers" }
+        },
+        "cat_microphones": {
+          "type": "featured_collection",
+          "settings": { "collection": "microphones" }
+        },
+        "cat_accessories": {
+          "type": "featured_collection",
+          "settings": { "collection": "accessories" }
+        }
+      },
+      "block_order": [
+        "cat_headphones",
+        "cat_earbuds",
+        "cat_speakers",
+        "cat_microphones",
+        "cat_accessories"
+      ],
+      "settings": {
+        "title": "Shop by Category",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 5,
+        "color_scheme": "scheme-1",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "nocta_trending": {
+      "type": "nocta-featured-eight",
+      "settings": {
+        "title": "Featured Products",
+        "heading_size": "h1",
+        "description": "<p>Hand-picked bestsellers in the same order as your shop.</p>",
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "nocta_trust": {
+      "type": "multicolumn",
+      "blocks": {
+        "trust_1": {
+          "type": "column",
+          "settings": {
+            "title": "Free Shipping",
+            "text": "<p>On all orders over $100 worldwide.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "trust_2": {
+          "type": "column",
+          "settings": {
+            "title": "2-Year Warranty",
+            "text": "<p>Full coverage on every NOCTA product.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "trust_3": {
+          "type": "column",
+          "settings": {
+            "title": "Easy Returns",
+            "text": "<p>30-day money-back guarantee.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "trust_4": {
+          "type": "column",
+          "settings": {
+            "title": "Long Battery",
+            "text": "<p>Up to 40 hours playback on select models.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["trust_1", "trust_2", "trust_3", "trust_4"],
+      "settings": {
+        "title": "The NOCTA Promise",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": true,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "nocta_story": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "The NOCTA Experience",
+            "heading_size": "h1"
+          }
+        },
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Premium audio for creators",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>NOCTA Audio was founded on a simple belief: every creator deserves access to professional-grade sound. From home studios to live venues, our gear delivers clarity, reliability and style.</p>",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Explore the Range",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": ["caption", "heading", "text", "button"],
+      "settings": {
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "ambient",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "nocta_stats": {
+      "type": "multicolumn",
+      "blocks": {
+        "stat_1": {
+          "type": "column",
+          "settings": {
+            "title": "50K+",
+            "text": "<p>Happy customers worldwide</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "stat_2": {
+          "type": "column",
+          "settings": {
+            "title": "4.9 ★",
+            "text": "<p>Average product rating</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "stat_3": {
+          "type": "column",
+          "settings": {
+            "title": "24h",
+            "text": "<p>Fast shipping on in-stock items</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "stat_4": {
+          "type": "column",
+          "settings": {
+            "title": "30",
+            "text": "<p>Products in the NOCTA catalog</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["stat_1", "stat_2", "stat_3", "stat_4"],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "2",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "nocta_flagship": {
+      "type": "featured-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Our best-selling studio headphones — ANC, 40-hour battery, Hi-Res Audio certified."
+          }
+        },
+        "buy": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false
+          }
+        }
+      },
+      "block_order": ["title", "price", "text", "buy"],
+      "settings": {
+        "product": "nocta-studio-pro",
+        "color_scheme": "scheme-1",
+        "secondary_background": true,
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "nocta_newsletter": {
+      "type": "newsletter",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Join the NOCTA Family",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Subscribe for exclusive deals, new product launches and audio tips from our team.</p>"
+          }
+        },
+        "form": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": ["heading", "text", "form"],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "nocta_hero",
+    "nocta_tagline",
+    "nocta_categories",
+    "nocta_trending",
+    "nocta_trust",
+    "nocta_story",
+    "nocta_stats",
+    "nocta_flagship",
+    "nocta_newsletter"
+  ]
+}

@@ -1,0 +1,940 @@
+/* NOCTA Audio — Shopify Dawn Premium CSS (Assets → nocta-custom.css) */
+/* Fonts: Theme settings → Typography → Syne + Inter */
+
+/* Global: force light text on ALL color schemes (fixes invisible catalog filters) */
+:root,
+.color-scheme-1,
+.color-scheme-2,
+.color-scheme-3,
+.color-scheme-4,
+.color-scheme-5,
+.gradient {
+  --color-foreground: 245, 245, 245 !important;
+  --color-background: 5, 5, 5 !important;
+  --color-base-text: 245, 245, 245 !important;
+  --color-base-background-1: 5, 5, 5 !important;
+  --color-base-background-2: 10, 10, 10 !important;
+}
+
+body,
+.color-scheme-1,
+.color-scheme-2,
+.gradient {
+  background-color: #050505 !important;
+  color: #f5f5f5 !important;
+}
+
+h1, h2, h3, h4, .h0, .h1, .h2, .h3 {
+  font-family: Syne, sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+}
+
+body, p, .caption, .card__information {
+  font-family: Inter, sans-serif !important;
+}
+
+/* ── Header — premium gold logo + nav ── */
+.header-wrapper,
+.shopify-section-header-sticky .header-wrapper {
+  background: rgba(5, 5, 5, 0.95) !important;
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(201, 162, 39, 0.12);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+}
+
+.header__heading-link .h2,
+.header__heading-link span.h2,
+.header__heading-link {
+  font-family: Syne, sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 1.15rem !important;
+  letter-spacing: 0.22em !important;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #f0d060 0%, #c9a227 45%, #9a7b1a 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  color: transparent !important;
+  text-shadow: none !important;
+}
+
+.header__menu-item span,
+.header__menu-item .header__active-menu-item {
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase;
+  color: #888 !important;
+  transition: color 0.25s, border-color 0.25s;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.header__menu-item:hover span {
+  color: #e8c547 !important;
+}
+
+.header__menu-item .header__active-menu-item,
+.header__menu-item[aria-current="page"] span,
+.list-menu__item--link:hover span {
+  color: #c9a227 !important;
+  border-bottom-color: #c9a227;
+}
+
+.header__icon .svg-wrapper {
+  color: #e8e8e8 !important;
+  transition: color 0.2s;
+}
+
+.header__icon:hover .svg-wrapper {
+  color: #c9a227 !important;
+}
+
+/* ── Announcement bar ── */
+.announcement-bar,
+.announcement-bar-section,
+.shopify-section-group-header-group .announcement-bar {
+  background: linear-gradient(90deg, #0a0a0a, #111, #0a0a0a) !important;
+  color: #c9a227 !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.2);
+}
+
+.announcement-bar__message,
+.announcement-bar__link {
+  color: #d4af37 !important;
+  padding: 11px 0 !important;
+}
+
+.announcement-bar__link:hover {
+  color: #f0d060 !important;
+}
+
+/* ── Homepage hero premium ── */
+.banner__heading {
+  color: #ffffff !important;
+  font-family: Syne, sans-serif !important;
+}
+
+.banner__text p {
+  color: #b0b0b0 !important;
+}
+
+.banner__box .button--secondary {
+  border-color: rgba(201, 162, 39, 0.4) !important;
+  color: #c9a227 !important;
+}
+
+/* Homepage section headings */
+.template-index .title-wrapper-with-link .title,
+.template-index .collection__title .title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem) !important;
+}
+
+.template-index .title-wrapper-with-link .subtitle,
+.template-index .collection__description {
+  color: #888 !important;
+  font-size: 0.95rem !important;
+  max-width: 560px;
+  line-height: 1.6;
+}
+
+/* Trust badges / multicolumn on homepage */
+.template-index .multicolumn-card__info h3 {
+  color: #c9a227 !important;
+  font-family: Syne, sans-serif !important;
+  font-size: 1rem !important;
+  letter-spacing: 0.06em !important;
+}
+
+/* Stats-style multicolumn (large numbers) */
+.template-index .multicolumn-list h3 {
+  font-size: 1.8rem !important;
+  color: #c9a227 !important;
+}
+
+/* Reduce empty gap if no hero yet */
+.template-index .shopify-section:first-of-type:not(.announcement-bar-section) {
+  padding-top: 0 !important;
+}
+
+
+/* ── Buttons ── */
+.button,
+.shopify-payment-button__button,
+.cart__checkout-button,
+.product-form__submit {
+  background-color: #c9a227 !important;
+  color: #0a0a0a !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  border: none !important;
+  transition: box-shadow 0.25s, transform 0.2s !important;
+}
+
+.button:hover,
+.product-form__submit:hover:not([disabled]) {
+  box-shadow: 0 8px 32px rgba(201, 162, 39, 0.3) !important;
+  transform: translateY(-1px);
+}
+
+.button--secondary {
+  background: transparent !important;
+  color: #f5f5f5 !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow: none !important;
+}
+
+/* ── Hero banner ── */
+.banner {
+  min-height: 88vh !important;
+}
+
+.banner__media img {
+  filter: brightness(0.42) saturate(0.85);
+}
+
+.banner__box {
+  background: transparent !important;
+  max-width: 680px;
+}
+
+.banner__heading {
+  font-size: clamp(2.4rem, 5.5vw, 4.8rem) !important;
+  line-height: 1.02 !important;
+  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.6);
+}
+
+.banner__text {
+  color: #aaa !important;
+  font-size: 1.05rem !important;
+  line-height: 1.7 !important;
+}
+
+/* ── Section titles ── */
+.title-wrapper-with-link,
+.collection__title {
+  margin-bottom: 2rem !important;
+}
+
+.title-wrapper-with-link .title,
+.collection__title .title {
+  font-family: Syne, sans-serif !important;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem) !important;
+  color: #f5f5f5 !important;
+  position: relative;
+}
+
+.title-wrapper-with-link .title::after,
+.collection__title .title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: #c9a227;
+  margin-top: 12px;
+  border-radius: 2px;
+}
+
+.title-wrapper-with-link .link,
+.collection__view-all a {
+  color: #c9a227 !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+}
+
+/* ── Product cards ── */
+.card-wrapper {
+  transition: transform 0.3s ease !important;
+}
+
+.card-wrapper:hover {
+  transform: translateY(-6px);
+}
+
+.card,
+.card--standard .card__inner {
+  background: #111 !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+
+.card-wrapper:hover .card {
+  border-color: rgba(201, 162, 39, 0.22) !important;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45) !important;
+}
+
+.card__media img {
+  transition: transform 0.5s ease !important;
+}
+
+.card-wrapper:hover .card__media img {
+  transform: scale(1.04);
+}
+
+.card__heading a {
+  color: #f5f5f5 !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+  line-height: 1.4 !important;
+}
+
+.card__information {
+  padding: 16px 18px 20px !important;
+}
+
+.price {
+  color: #c9a227 !important;
+  font-weight: 700 !important;
+}
+
+.price--on-sale .price-item--regular {
+  color: #555 !important;
+}
+
+.badge {
+  background: #c9a227 !important;
+  color: #0a0a0a !important;
+  border-radius: 4px !important;
+  font-size: 0.68rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  font-weight: 700 !important;
+}
+
+/* ── Collection tiles ── */
+.collection-list__item .card {
+  min-height: 300px;
+}
+
+.collection-card-wrapper .card__media img {
+  transition: transform 0.5s ease;
+}
+
+.collection-card-wrapper:hover .card__media img {
+  transform: scale(1.06);
+}
+
+/* ── Image with text ── */
+.image-with-text__content {
+  background: #0d0d0d !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  border-radius: 20px !important;
+  padding: 48px !important;
+}
+
+.image-with-text__heading {
+  font-size: clamp(1.6rem, 3vw, 2.2rem) !important;
+}
+
+.image-with-text__text {
+  color: #999 !important;
+  line-height: 1.75 !important;
+}
+
+/* ── Multicolumn trust badges ── */
+.multicolumn-card {
+  background: #111 !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  border-radius: 16px !important;
+  padding: 12px !important;
+  transition: border-color 0.25s;
+}
+
+.multicolumn-card:hover {
+  border-color: rgba(201, 162, 39, 0.2) !important;
+}
+
+.multicolumn-card__info h3 {
+  font-size: 0.95rem !important;
+  letter-spacing: 0.04em !important;
+}
+
+.multicolumn-card__info p {
+  color: #888 !important;
+  font-size: 0.88rem !important;
+}
+
+/* ── Rich text ── */
+.rich-text__heading {
+  font-family: Syne, sans-serif !important;
+}
+
+.rich-text__text {
+  color: #888 !important;
+}
+
+/* ── Product page ── */
+.product__title {
+  font-family: Syne, sans-serif !important;
+  font-size: clamp(1.6rem, 3vw, 2.4rem) !important;
+}
+
+.product__description {
+  color: #bbb !important;
+  line-height: 1.75 !important;
+}
+
+.product__description h3 {
+  color: #c9a227 !important;
+  font-size: 0.85rem !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  margin-top: 2rem !important;
+  padding-bottom: 8px !important;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.2) !important;
+}
+
+.product__description ul {
+  padding-left: 1.2rem !important;
+}
+
+.product__description li {
+  margin-bottom: 6px !important;
+  color: #999 !important;
+}
+
+.product__media-wrapper {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.product__media img {
+  background: #0a0a0a;
+}
+
+/* ── Collection page ── */
+.template-collection .color-scheme-1,
+.template-collection .color-scheme-2,
+.template-collection .gradient {
+  --color-foreground: 245, 245, 245 !important;
+  --color-background: 5, 5, 5 !important;
+  --color-base-text: 245, 245, 245 !important;
+}
+
+.collection-hero,
+.collection-hero.color-scheme-1,
+.collection-hero.color-scheme-2 {
+  background: #050505 !important;
+}
+
+.collection-hero__title,
+.collection-hero__title.h1,
+.collection__title .title,
+h1.collection-hero__title,
+.template-collection .title,
+.template-collection h1 {
+  font-family: Syne, sans-serif !important;
+  font-size: clamp(2rem, 4vw, 3rem) !important;
+  color: #f5f5f5 !important;
+}
+
+.collection-hero__description {
+  color: #999 !important;
+}
+
+/* Filters, sort, product count — must be visible on dark bg */
+.template-collection,
+.template-collection .gradient,
+.template-collection .page-width,
+.facets-container,
+.facets-wrapper,
+.facets-vertical,
+.facets-vertical-sort,
+.product-count,
+.product-count-vertical,
+#ProductCount,
+#ProductCountDesktop,
+#ProductCountMobile {
+  color: #f5f5f5 !important;
+}
+
+.product-count__text,
+.product-count-vertical .product-count__text {
+  color: #888 !important;
+}
+
+.facets__heading,
+.facets__summary,
+.facets__summary > span,
+.facets__summary > div,
+.facets__summary-label,
+.facets__label,
+.facet-filters__label,
+.facet-filters__field label,
+.facet-filters__field .caption-large,
+.mobile-facets__open-label,
+.mobile-facets__heading,
+.mobile-facets__count,
+.mobile-facets__submenu .facets__summary {
+  color: #ccc !important;
+}
+
+.facets__summary:hover,
+.facets__summary:hover .facets__summary-label,
+.facets__summary:hover span {
+  color: #c9a227 !important;
+}
+
+.facet-filters__sort,
+.facet-filters sorting,
+.sorting caption {
+  color: #f5f5f5 !important;
+}
+
+.select__select,
+.facet-filters__sort .select__select,
+.mobile-facets__sort .select__select {
+  color: #f5f5f5 !important;
+  background-color: #111 !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+.select .svg-wrapper,
+.facets__summary .icon-caret,
+.facets__summary svg,
+.mobile-facets__open .svg-wrapper {
+  color: #f5f5f5 !important;
+}
+
+.facets__disclosure-vertical,
+.facets__display,
+.facets__display-vertical,
+.mobile-facets__inner {
+  background: #111 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #f5f5f5 !important;
+}
+
+.facets__reset,
+.facets__clear,
+.active-facets__button,
+.active-facets__button-inner,
+.active-facets__button-remove {
+  color: #f5f5f5 !important;
+}
+
+.facets__checkbox + svg + label,
+.facets__label,
+.list-menu__item label,
+.mobile-facets__label {
+  color: #ddd !important;
+}
+
+.mobile-facets__open {
+  color: #f5f5f5 !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+.mobile-facets__footer {
+  background: #111 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.facets__heading,
+.facets__summary {
+  color: #999 !important;
+  font-size: 0.8rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+}
+
+/* ── Newsletter ── */
+.newsletter {
+  background: linear-gradient(135deg, rgba(201, 162, 39, 0.08), #0a0a0a) !important;
+  border: 1px solid rgba(201, 162, 39, 0.18) !important;
+  border-radius: 24px !important;
+  margin: 0 24px 80px !important;
+  padding: 16px !important;
+}
+
+.newsletter__heading {
+  font-family: Syne, sans-serif !important;
+}
+
+.newsletter__subheading {
+  color: #888 !important;
+}
+
+/* ── Footer ── */
+.footer {
+  background: #080808 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.footer-block__heading {
+  color: #c9a227 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  font-size: 0.72rem !important;
+}
+
+.footer-block__details-content,
+.footer__copyright {
+  color: #666 !important;
+}
+
+.footer__content-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* ── Links ── */
+.link,
+.customer a {
+  color: #c9a227 !important;
+}
+
+.color-scheme-1 .button--secondary,
+.color-scheme-2 .button--secondary {
+  color: #f5f5f5 !important;
+}
+
+/* ── Spacing polish ── */
+.shopify-section {
+  scroll-margin-top: 80px;
+}
+
+.page-width {
+  max-width: 1320px !important;
+}
+
+.section-template--featured-collection-padding,
+.section-template--collection-list-padding {
+  padding-top: 64px !important;
+  padding-bottom: 64px !important;
+}
+
+/* ── CATALOG visibility fix (filters, sort, product count) ── */
+#MainContent .facets-wrapper,
+#MainContent .facets-container,
+#MainContent .collection-hero,
+#MainContent .product-grid-container,
+body.template-collection #MainContent,
+body[class*="collection"] #MainContent {
+  --color-foreground: 245, 245, 245 !important;
+  --color-background: 5, 5, 5 !important;
+}
+
+#MainContent .collection-hero__title,
+#MainContent .collection__title,
+#MainContent .collection__title .title,
+#MainContent h1.title,
+#MainContent .facets__heading,
+#MainContent .facets__summary,
+#MainContent .facets__summary-label,
+#MainContent .facets__summary span,
+#MainContent .facet-filters__label,
+#MainContent .facet-filters__field label,
+#MainContent .product-count,
+#MainContent .product-count__text,
+#MainContent product-count,
+#MainContent .mobile-facets__open-label,
+#MainContent .mobile-facets__heading {
+  color: #f0f0f0 !important;
+}
+
+#MainContent .select .svg-wrapper,
+#MainContent .icon-caret {
+  color: #ffffff !important;
+}
+
+/* Facets must stay clickable (sort + filter) */
+.facets-wrapper,
+.facets-container,
+.facets__form,
+.facets__disclosure,
+.facets__summary,
+.facet-filters,
+.facet-filters__field,
+.select,
+.select__select {
+  pointer-events: auto !important;
+  position: relative;
+  z-index: 3;
+}
+
+.facets__summary,
+.facet-filters__sort .select__select,
+.mobile-facets__open {
+  cursor: pointer !important;
+}
+
+select.select__select option {
+  background: #1a1a1a !important;
+  color: #ffffff !important;
+}
+
+/* Premium collection page headline */
+.collection-hero {
+  padding: 48px 0 24px !important;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.1);
+  margin-bottom: 8px;
+}
+
+.collection-hero__title,
+#MainContent h1.collection-hero__title {
+  color: #ffffff !important;
+  letter-spacing: -0.03em !important;
+  text-shadow: 0 2px 24px rgba(201, 162, 39, 0.15);
+}
+
+.collection-hero__title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(90deg, #c9a227, transparent);
+  margin-top: 16px;
+  border-radius: 2px;
+}
+
+/* Catalog toolbar row */
+.facets-wrapper,
+.facets-vertical-sort {
+  padding: 20px 0 28px !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 32px !important;
+}
+
+.facets__heading,
+#MainContent .facets__heading {
+  color: #c9a227 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+}
+
+#MainContent .facets__summary,
+#MainContent .facets__summary-label,
+#MainContent .facets__summary span {
+  color: #e0e0e0 !important;
+}
+
+#MainContent .facet-filters__label {
+  color: #c9a227 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  font-size: 0.75rem !important;
+}
+
+#MainContent .product-count__text {
+  color: #777 !important;
+  font-size: 0.85rem !important;
+}
+
+#MainContent .select__select {
+  min-width: 180px;
+  padding: 10px 36px 10px 14px !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(201, 162, 39, 0.25) !important;
+  cursor: pointer !important;
+}
+
+#MainContent .select__select:focus {
+  border-color: #c9a227 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(201, 162, 39, 0.2) !important;
+}
+
+.facets__display,
+.facets__display-vertical {
+  z-index: 10 !important;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* ══════════════════════════════════════════════════════════
+   NOCTA PREMIUM LAYER — homepage sections, effects, polish
+   ══════════════════════════════════════════════════════════ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050505 !important;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(201, 162, 39, 0.07), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(201, 162, 39, 0.04), transparent) !important;
+}
+
+.header-wrapper.nocta-scrolled {
+  background: rgba(5, 5, 5, 0.98) !important;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.55) !important;
+  border-bottom-color: rgba(201, 162, 39, 0.18) !important;
+}
+
+.nocta-gold-word {
+  background: linear-gradient(135deg, #f0d060, #c9a227);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Tagline bar */
+.template-index .rich-text__text p {
+  color: #666 !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  text-align: center;
+  padding: 8px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Category cards — premium overlay */
+.section-collection-list .card {
+  border-radius: 20px !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.section-collection-list .card__content {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85)) !important;
+  padding: 24px 20px !important;
+}
+
+.section-collection-list .card__heading a {
+  color: #fff !important;
+  font-family: Syne, sans-serif !important;
+  font-size: 1rem !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+}
+
+.section-collection-list .card__caption {
+  color: #c9a227 !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+}
+
+/* Alternating section backgrounds on homepage */
+.template-index .shopify-section:nth-child(even):not(.announcement-bar-section) {
+  background: rgba(255, 255, 255, 0.015) !important;
+}
+
+/* Featured product spotlight */
+.featured-product {
+  border-top: 1px solid rgba(201, 162, 39, 0.12) !important;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.12) !important;
+}
+
+.featured-product .product__title {
+  color: #fff !important;
+}
+
+.featured-product .product__text {
+  color: #999 !important;
+  line-height: 1.7 !important;
+}
+
+/* View all button */
+.collection__view-all .button,
+.featured-collection .button {
+  margin-top: 8px;
+}
+
+/* Sale badge pulse */
+@keyframes nocta-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(201, 162, 39, 0.4); }
+  50% { box-shadow: 0 0 0 6px rgba(201, 162, 39, 0); }
+}
+
+.card .badge {
+  animation: nocta-pulse 3s ease infinite;
+}
+
+/* Product card shine on hover */
+.card__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 40%, rgba(201, 162, 39, 0.06) 50%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
+}
+
+.card-wrapper:hover .card__media::after {
+  opacity: 1;
+}
+
+.card__media {
+  position: relative;
+  background: #0a0a0a !important;
+}
+
+/* Cart drawer / modal dark */
+.cart-drawer,
+.drawer__inner,
+.modal__content {
+  background: #0d0d0d !important;
+  color: #f5f5f5 !important;
+}
+
+/* Page content (About, Contact) */
+.main-page-title,
+.page-title {
+  color: #fff !important;
+  font-family: Syne, sans-serif !important;
+}
+
+.main-page-content,
+.rte {
+  color: #aaa !important;
+  line-height: 1.75 !important;
+}
+
+/* Search modal */
+.search-modal__content,
+.predictive-search {
+  background: #111 !important;
+  color: #f5f5f5 !important;
+}
+
+/* Footer premium */
+.footer {
+  background: linear-gradient(180deg, #080808, #030303) !important;
+  padding-top: 48px !important;
+}
+
+.footer-block__brand-info p {
+  color: #555 !important;
+  line-height: 1.7 !important;
+  max-width: 320px;
+}
+
+/* Section label above titles */
+.title-wrapper-with-link::before,
+.collection__title::before {
+  content: "NOCTA";
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.28em;
+  color: #c9a227;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-family: Inter, sans-serif;
+}
+
+.template-index .collection-list-wrapper .title-wrapper-with-link::before {
+  content: "BROWSE";
+}
+
+.template-index .featured-collection .title-wrapper-with-link::before {
+  content: "FEATURED";
+}

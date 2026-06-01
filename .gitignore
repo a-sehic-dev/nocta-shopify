@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.cursor/
+
+# Vercel / React demo (separate repo: nocta-web)
+_vercel-bundle.js
+vercel-products.json
+nocta-web-preview/
+build-from-vercel.mjs
+extract-vercel-products.mjs
+
+# Logs
+*.log
+node_modules/
