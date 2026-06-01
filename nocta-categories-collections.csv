@@ -1,0 +1,31 @@
+Handle,Title,Body (HTML),Published,Sort Order,Product Handle,Product Command
+headphones,Headphones,<p>Premium over-ear and studio headphones.</p>,TRUE,Manual,nocta-studio-pro,MERGE
+headphones,,,,,nocta-elite-anc,MERGE
+headphones,,,,,nocta-reference-x1,MERGE
+headphones,,,,,nocta-cloud-nine,MERGE
+headphones,,,,,nocta-midnight,MERGE
+headphones,,,,,nocta-aurora,MERGE
+earbuds,Earbuds,<p>True wireless earbuds for every lifestyle.</p>,TRUE,Manual,nocta-air-elite,MERGE
+earbuds,,,,,nocta-air-pro,MERGE
+earbuds,,,,,nocta-air-lite,MERGE
+earbuds,,,,,nocta-air-max,MERGE
+earbuds,,,,,nocta-air-sport,MERGE
+earbuds,,,,,nocta-air-fit,MERGE
+speakers,Speakers,<p>Portable and home speakers with powerful sound.</p>,TRUE,Manual,nocta-sound-tower,MERGE
+speakers,,,,,nocta-mini-boom,MERGE
+speakers,,,,,nocta-home-max,MERGE
+speakers,,,,,nocta-party-box,MERGE
+speakers,,,,,nocta-pocket-blast,MERGE
+speakers,,,,,nocta-beach-boom,MERGE
+microphones,Microphones,<p>Studio and podcast microphones.</p>,TRUE,Manual,nocta-podcaster-pro,MERGE
+microphones,,,,,nocta-stream-mic,MERGE
+microphones,,,,,nocta-studio-vocal,MERGE
+microphones,,,,,nocta-usb-condenser,MERGE
+microphones,,,,,nocta-interview-kit,MERGE
+microphones,,,,,nocta-voice-over,MERGE
+accessories,Accessories,<p>DACs, amps, cables and essentials.</p>,TRUE,Manual,nocta-dac-pro,MERGE
+accessories,,,,,nocta-headphone-amp,MERGE
+accessories,,,,,nocta-premium-cable-12m,MERGE
+accessories,,,,,nocta-premium-cable-3m,MERGE
+accessories,,,,,nocta-ear-cushions-kit,MERGE
+accessories,,,,,nocta-carry-case-premium,MERGE

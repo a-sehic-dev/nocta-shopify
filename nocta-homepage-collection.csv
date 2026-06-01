@@ -1,0 +1,10 @@
+Handle,Title,Body (HTML),Published,Sort Order,Product Handle,Product Command
+homepage-featured,Homepage Featured,<p>Curated mix of headphones, earbuds, speakers, mics and accessories for the homepage.</p>,TRUE,Manual,nocta-studio-pro,MERGE
+homepage-featured,,,,,nocta-reference-x1,MERGE
+homepage-featured,,,,,nocta-midnight,MERGE
+homepage-featured,,,,,nocta-air-elite,MERGE
+homepage-featured,,,,,nocta-sound-tower,MERGE
+homepage-featured,,,,,nocta-home-max,MERGE
+homepage-featured,,,,,nocta-party-box,MERGE
+homepage-featured,,,,,nocta-podcaster-pro,MERGE
+homepage-featured,,,,,nocta-dac-pro,MERGE
